@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="ssc.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="logo">Abubaker Qiam</div>
+        <ul class="nav3">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="section home reveal">
+      <div class="content">
+        <h1>Hi, I’m a Web Developer</h1>
+        <p>I turn ideas into clean, modern and responsive websites.</p>
+        <img src="Screenshot 2026-05-09 142652.png" class="profile" />
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about reveal">
+      <h2>About Me</h2>
+      <p>I am a frontend developer who loves turning ideas into clean, modern and responsive web experiences.</p>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section work reveal">
+      <h2>My Work</h2>
+      <div class="grid">
+        <div class="card"><a href="shortly/index.html">Project 1</a></div>
+        <div class="card"><a href="fylo/index.html">Project 2</a></div>
+        <div class="card"><a href="loopstudios/index.html">Project 3</a></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact reveal">
+      <h2>Contact</h2>
+      <form class="input nav3">
+        <input type="text" placeholder="Name" />
+        <input type="email" placeholder="Email" />
+        <textarea placeholder="Message"></textarea>
+        <button>Send</button>
+        <div class="view">
+          <a href="tel:+93 784 589 403">+93 784 589 403 </a>
+
+          <a href="mailto: abubkerqiam007@gmail.com"
+            >abubkerqiam007@gmail.com
+          </a>
+        </div>
+      </form>
+    </section>
+    <footer>
+      <p>© 2026 Portfolio</p>
+    </footer>
+
+    <script>
+      const elements = document.querySelectorAll(".reveal");
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          }
+        });
+      });
+      elements.forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
